@@ -134,3 +134,7 @@ scripts/           CLI entry points;  tests/  pytest suite;  docs/  methodology 
 * Deterministic matching relies on regex and aliases. Unusual paraphrases need the judge. Check `scripts/validate_grader.py` before you trust grader numbers.
 * Safety answer keys are drafts and must be reviewed by a clinician before any safety claim is published.
 * Disclosures are template-based (optionally rewritten by an LLM and then re-validated), so the language is less varied than real user text.
+
+## Credits & Hackathon Team
+
+I worked on this repository during the **Frontier AI Evals (`frontieraievals`)** hackathon alongside **Rishi Gullapalli**, **Anika Seshan**, and **Sanjay Oruganti**, who all contributed to completing this project.
